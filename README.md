@@ -1,1 +1,3 @@
-# Trybe--Exerc-cios
+# Repositório de exercício da Trybe
+
+Esse repositório contem todos os exercícios que estou fazendo conforme estou estudando na Trybe para me tornar uma desenvolvedora.
